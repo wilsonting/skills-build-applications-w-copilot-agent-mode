@@ -78,6 +78,7 @@ export async function createTeam(input: unknown) {
   return Team.create({ name: name.trim(), mascot: mascot.trim(), members: memberIds });
 }
 
+
 export async function getLeaderboard() {
   const [teams, totals] = await Promise.all([
     Team.find().lean(),
