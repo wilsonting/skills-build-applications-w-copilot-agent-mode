@@ -12,3 +12,4 @@ export default function Activities() {
         <p role="status">No activities yet.</p>}
   </CapabilityCard>;
 }
+
