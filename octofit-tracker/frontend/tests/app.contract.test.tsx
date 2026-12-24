@@ -16,6 +16,7 @@ const capabilities = [
 ];
 
 
+
 describe('OctoFit presentation contract', () => {
   afterEach(() => {
     cleanup();
