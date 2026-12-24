@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import { connectDatabase, disconnectDatabase } from '../config/database.js';
 import { Activity, Team, User, Workout } from '../models/index.js';
 
